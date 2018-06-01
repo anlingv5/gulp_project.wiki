@@ -11,8 +11,7 @@
   `var gulp= require('gulp')
    gulp.task('default',function(){
      //your code
-   })
-   `
+   })`
    gulp本身已经配置好了，执行`$ gulp`
 5.安装gulp插件，引入下面package.json文件，执行npm install安装
   `{
@@ -64,11 +63,9 @@ gulp-plumber:避免因错误而中断gulp
  gulp.src('./src/*.ext')
     .pipe(plumber())
     .pipe(coffee())
-    .pipe(gulp.dest('./dist'));
-`
+    .pipe(gulp.dest('./dist'));`
 6.目录结构
-`
-|-testProject           (项目名称)
+`|-testProject           (项目名称)
     |–.git              通过git进行版本控制,项目自动生成这个文件
     |–node_modules      插件包目录
     |–dist          **发布环境**（编译自动生成的）
@@ -82,8 +79,7 @@ gulp-plumber:避免因错误而中断gulp
         |–js            js文件
         |–index.html    静态文件
     |–gulpfile.js       gulp配置文件
-    |–package.json      依赖模块json文件,在项目目录下执行 npm install 会安装项目所有的依赖模块，方便自动化构建方案在项目之间的的快速复用
-`
+    |–package.json      依赖模块json文件,在项目目录下执行 npm install 会安装项目所有的依赖模块，方便自动化构建方案在项目之间的的快速复用`
 
 7. gulpfile.js
 `var gulp = require('gulp');
@@ -298,6 +294,5 @@ gulp.task('serve', function() {
 //         // console.log('File ' + event.path + ' was ' + event.type + ', running tasks...');
 //         console.log('事件路径： ' + event.path + ' 事件类型： ' + event.type + ', 正在执行的任务：style');
 //     });
-// });
-`
+// });`
   
